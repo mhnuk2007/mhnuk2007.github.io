@@ -11,7 +11,8 @@ const FEATURED_PROJECTS = [
     featuredDescription:
       'An open-source distributed financial network simulator connecting independent participant services (banks, merchants, gateways), orchestrating payment state machines with UNKNOWN, enforcing strict idempotency, and injecting deterministic distributed systems failures.',
     technologies: ['Java 21', 'Spring Boot 3', 'Spring Modulith', 'PostgreSQL 17', 'Flyway', 'Testcontainers', 'Docker'],
-    html_url: 'https://github.com/mhnuk2007/finsim',
+    html_url: 'https://finsim.mhnuk2007.tech/',
+    isLive: true,
     language: 'Java'
   },
   {
@@ -166,7 +167,7 @@ export default function Projects() {
                   </svg>
                 </div>
 
-                {project.isPrivate ? (
+                {project.isPrivate || project.isLive ? (
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                     <span className="relative flex h-2 w-2">
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
@@ -207,7 +208,7 @@ export default function Projects() {
                 </span>
 
                 <span className="text-xs font-medium text-slate-300 group-hover:text-brand-primary transition-colors flex items-center gap-1.5">
-                  {project.isPrivate ? 'Launch Application' : 'View Source'}
+                  {project.isPrivate || project.isLive ? 'Launch Application' : 'View Source'}
                   <svg
                     className="w-3.5 h-3.5"
                     fill="none"
