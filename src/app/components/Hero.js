@@ -27,6 +27,9 @@ export default function Hero() {
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-slate-100">
+              <span className="block text-xl md:text-2xl text-slate-400 mb-2">
+                Mohan Lal
+              </span>
               Java Full Stack Developer
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary text-3xl md:text-4xl lg:text-5xl block mt-2">

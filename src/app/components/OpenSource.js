@@ -13,12 +13,19 @@ export default function OpenSource() {
         },
         {
             title: 'Eclipse JNoSQL',
-            badge: 'Merged PRs #765, #768, #209, #764',
+            badge: 'Merged PRs',
             badgeClass: 'text-brand-primary bg-brand-primary/10 border-brand-primary/20',
             description:
                 'Investigated and resolved ServiceLoader TCCL discovery issues in reactive Quarkus applications (#765, #768), fixed Page.totalElements outside transaction lifecycle (#209, #210), and implemented asynchronous repository methods with CompletionStage (#764).',
             tags: ['Java', 'Jakarta EE', 'ServiceLoader', 'Quarkus', 'TCCL', 'Testing'],
             url: 'https://github.com/eclipse-jnosql/jnosql',
+            pullRequests: [
+                { label: '#765', url: 'https://github.com/eclipse-jnosql/jnosql/pull/765' },
+                { label: '#768', url: 'https://github.com/eclipse-jnosql/jnosql/pull/768' },
+                { label: '#209', url: 'https://github.com/eclipse-jnosql/jnosql-extensions/pull/209' },
+                { label: '#210', url: 'https://github.com/eclipse-jnosql/jnosql-extensions/pull/210' },
+                { label: '#764', url: 'https://github.com/eclipse-jnosql/jnosql/pull/764' },
+            ],
         },
         {
             title: 'Jakarta Data',
@@ -28,6 +35,10 @@ export default function OpenSource() {
                 'Contributed portable TCK test coverage verifying exceptional async CompletionStage completion on entity constraints (#1556), and transaction flush mode semantics for QueryOptions on @JakartaQuery (#1561) verified against Open Liberty.',
             tags: ['Jakarta Data', 'TCK', 'Open Liberty', 'Async', 'Transactions'],
             url: 'https://github.com/jakartaee/data',
+            pullRequests: [
+                { label: '#1556', url: 'https://github.com/jakartaee/data/pull/1556' },
+                { label: '#1561', url: 'https://github.com/jakartaee/data/pull/1561' },
+            ],
         },
         {
             title: 'Jakarta Agentic AI & Spring Lens',
@@ -37,6 +48,10 @@ export default function OpenSource() {
                 'Introduced JSR 354 MonetaryAmount into Jakarta Agentic AI fraud detection models (#59), and implemented immutable BeanDefinitionSummary records with defensive copying and test coverage for Spring Lens (#270).',
             tags: ['Spring AI', 'Jakarta EE', 'JSR 354', 'Spring Boot', 'Domain Modeling'],
             url: 'https://github.com/jakartaee/agentic-ai',
+            pullRequests: [
+                { label: '#59', url: 'https://github.com/jakartaee/agentic-ai/pull/59' },
+                { label: '#270', url: 'https://github.com/sdlc-pro/spring-lens/pull/270' },
+            ],
         },
     ];
 
@@ -71,12 +86,9 @@ export default function OpenSource() {
 
                 <div className="grid md:grid-cols-2 gap-6">
                     {contributions.map((item) => (
-                        <a
+                        <article
                             key={item.title}
-                            href={item.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="card-base p-8 group flex flex-col h-full hover:bg-slate-900/80 transition-colors"
+                            className="card-base p-8 group flex flex-col h-full"
                         >
                             <div className="flex items-start justify-between mb-4">
                                 <h3 className="text-xl font-bold text-slate-200 group-hover:text-brand-primary transition-colors">
@@ -102,15 +114,35 @@ export default function OpenSource() {
                                 ))}
                             </div>
 
-                            <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-800">
-                                <span className="text-xs font-medium text-slate-400 group-hover:text-brand-primary flex items-center gap-1 transition-colors">
-                                    View Repository & Contributions
+                            <div className="mt-auto pt-4 border-t border-slate-800">
+                                {item.pullRequests && (
+                                    <div className="flex flex-wrap gap-3 mb-4">
+                                        {item.pullRequests.map((pullRequest) => (
+                                            <a
+                                                key={pullRequest.url}
+                                                href={pullRequest.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="text-xs font-medium text-slate-400 hover:text-brand-primary transition-colors"
+                                            >
+                                                PR {pullRequest.label}
+                                            </a>
+                                        ))}
+                                    </div>
+                                )}
+                                <a
+                                    href={item.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-xs font-medium text-slate-400 hover:text-brand-primary flex items-center gap-1 transition-colors"
+                                >
+                                    View Repository
                                     <svg className="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 002 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                                     </svg>
-                                </span>
+                                </a>
                             </div>
-                        </a>
+                        </article>
                     ))}
                 </div>
             </div>
