@@ -7,6 +7,6 @@ export default function robots() {
             allow: '/',
             disallow: '/private/',
         },
-        sitemap: 'https://mhnuk2007.github.io/sitemap.xml',
+        sitemap: 'https://mhnuk2007.tech/sitemap.xml',
     }
 }

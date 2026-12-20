@@ -14,7 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://mhnuk2007.github.io"),
+  metadataBase: new URL("https://mhnuk2007.tech"),
 
   title: {
     default: "Mohan Lal | Java Full Stack Developer",
@@ -53,7 +53,7 @@ export const metadata = {
   authors: [
     {
       name: "Mohan Lal",
-      url: "https://mhnuk2007.github.io/",
+      url: "https://mhnuk2007.tech/",
     },
   ],
 
@@ -67,7 +67,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://mhnuk2007.github.io/",
+    url: "https://mhnuk2007.tech/",
     title: "Mohan Lal | Java Full Stack Developer",
     description:
         "Java, Spring Boot, microservices, Jakarta EE, cloud-native development, and open-source contributions.",
@@ -99,10 +99,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://mhnuk2007.github.io/#person",
+      "@id": "https://mhnuk2007.tech/#person",
       name: "Mohan Lal",
-      url: "https://mhnuk2007.github.io/",
-      image: "https://mhnuk2007.github.io/myphoto.png",
+      url: "https://mhnuk2007.tech/",
+      image: "https://mhnuk2007.tech/myphoto.png",
       jobTitle: "Java Full Stack Developer",
       sameAs: [
         "https://github.com/mhnuk2007",
@@ -121,11 +121,11 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://mhnuk2007.github.io/#website",
-      url: "https://mhnuk2007.github.io/",
+      "@id": "https://mhnuk2007.tech/#website",
+      url: "https://mhnuk2007.tech/",
       name: "Mohan Lal | Java Full Stack Developer",
       publisher: {
-        "@id": "https://mhnuk2007.github.io/#person"
+        "@id": "https://mhnuk2007.tech/#person"
       }
     }
   ]
