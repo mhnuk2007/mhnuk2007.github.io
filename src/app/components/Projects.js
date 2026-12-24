@@ -35,7 +35,7 @@ const FEATURED_PROJECTS = [
     title: 'Online Exam & Result Management System',
     category: 'Flagship Project',
     featuredDescription:
-      'A full-featured microservices platform for managing the complete online examination lifecycle, from user registration and question management to exam attempts and results.',
+      'Spring Boot microservices exam platform — OAuth2 authorization server, API gateway with JWT validation, Kafka-graded attempts, database-per-service, Next.js frontend. In active hardening.',
     technologies: ['Java', 'Spring Boot', 'Next.js', 'Microservices'],
     html_url: 'https://github.com/mhnuk2007/oerms',
     language: 'Java'
@@ -58,7 +58,7 @@ const FEATURED_PROJECTS = [
     title: 'Distributed Job Scheduler',
     category: 'Distributed Systems',
     featuredDescription:
-      'A distributed job scheduling system using PostgreSQL FOR UPDATE SKIP LOCKED for safe concurrent claiming across worker replicas, with retry, backoff and replay for reliable, idempotent job execution.',
+      'A distributed job scheduling system using PostgreSQL FOR UPDATE SKIP LOCKED for safe concurrent claiming across worker replicas — exactly-once claiming, at-least-once execution with exponential-backoff retries and dead-letter replay.',
     technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Distributed Systems'],
     html_url: 'https://github.com/mhnuk2007/jobscheduler',
     language: 'Java'

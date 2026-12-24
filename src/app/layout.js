@@ -22,7 +22,7 @@ export const metadata = {
   },
 
   description:
-      "Mohan Lal is a Java Backend Engineer specializing in Spring Boot and Jakarta EE, distributed systems, and Eclipse/Jakarta EE open-source contributions.",
+      "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
 
   keywords: [
     "Mohan Lal",
@@ -39,14 +39,11 @@ export const metadata = {
     "Jakarta NoSQL",
     "Eclipse JNoSQL",
     "Microservices",
+    "Distributed Systems",
+    "Eclipse GlassFish",
     "REST APIs",
     "Docker",
-    "Kubernetes",
-    "AWS",
-    "Terraform",
     "PostgreSQL",
-    "Spring AI",
-    "AI Engineering",
     "Open Source Contributor",
   ],
 
@@ -70,7 +67,7 @@ export const metadata = {
     url: "https://mhnuk2007.tech/",
     title: "Mohan Lal | Java Backend Engineer",
     description:
-        "Java, Spring Boot, microservices, Jakarta EE, cloud-native development, and open-source contributions.",
+        "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
     siteName: "Mohan Lal",
   },
 
@@ -78,7 +75,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mohan Lal | Java Backend Engineer",
     description:
-        "Java, Spring Boot, microservices, Jakarta EE, cloud-native development, and open-source contributions.",
+        "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
   },
 
   robots: {
@@ -113,6 +110,8 @@ const jsonLd = {
         "Spring Boot",
         "Jakarta EE",
         "Microservices",
+    "Distributed Systems",
+    "Eclipse GlassFish",
         "PostgreSQL",
         "Next.js",
         "Docker",

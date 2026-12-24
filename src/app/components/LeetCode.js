@@ -15,7 +15,7 @@ export default function LeetCode() {
             </h2>
 
             <p className="text-slate-400 leading-relaxed">
-              Consistent problem-solving through LeetCode demonstrates core competencies in data structures, algorithms, and logical breakdown. It reflects daily coding discipline and strong technical interview readiness.
+              Consistent problem-solving practice through LeetCode, focused on data structures, algorithms, and logical breakdown. Solutions are archived with alternative approaches, edge cases, and runtime analyses.
             </p>
           </div>
 
@@ -81,7 +81,7 @@ export default function LeetCode() {
             </div>
 
             <p className="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
-              A highly organized GitHub repository charting progression across hundreds of solved problems, heavily commented with alternative approaches, edge cases, and runtime analyses.
+              A GitHub repository of Java LeetCode solutions, organized by pattern and commented with alternative approaches, edge cases, and runtime analyses.
             </p>
 
             <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-800">
