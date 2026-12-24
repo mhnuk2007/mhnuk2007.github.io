@@ -106,7 +106,7 @@ export default function OpenSource() {
                         </h2>
 
                         <p className="text-slate-400 leading-relaxed">
-                            19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (December 2026) — root-cause bug fixes, TCK development, and enterprise specification work — alongside independent projects such as FinSim.
+                            Root-cause bug fixes, TCK development, and enterprise specification work in Eclipse, Jakarta EE and Spring-ecosystem projects — alongside independent projects such as FinSim.
                         </p>
                     </div>
 

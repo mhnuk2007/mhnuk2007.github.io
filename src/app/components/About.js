@@ -48,10 +48,7 @@ export default function About() {
                 <strong className="text-brand-primary">
                   Eclipse and Jakarta EE open-source projects
                 </strong>{' '}
-                — 19 merged upstream pull requests in Eclipse, Jakarta EE and
-                Spring-ecosystem projects (December 2026), including work
-                credited in the Eclipse GlassFish 8.0.5 release notes. I am
-                also exploring AI engineering topics such as
+                and explore AI engineering topics such as
                 retrieval-augmented generation and vector databases.
               </p>
             </div>
@@ -87,19 +84,6 @@ export default function About() {
 
               <div className="text-sm font-medium text-slate-400 uppercase tracking-wider">
                 Application Framework
-              </div>
-            </div>
-
-            {/* Open Source */}
-            <div className="card-base p-6 col-span-1 sm:col-span-2 relative overflow-hidden group">
-              <div className="relative z-10">
-                <h3 className="text-xl font-bold text-slate-200 mb-2">
-                  Open Source
-                </h3>
-
-                <p className="text-slate-400 text-sm leading-relaxed">
-                  19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (December 2026), including Eclipse GlassFish, Jakarta Data, Jakarta Persistence and Eclipse JNoSQL.
-                </p>
               </div>
             </div>
 

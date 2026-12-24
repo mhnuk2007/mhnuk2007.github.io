@@ -2,12 +2,12 @@
 
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import ProofStrip from './components/ProofStrip';
 import About from './components/About';
 import Projects from './components/Projects';
 import OpenSource from './components/OpenSource';
 import Skills from './components/Skills';
 import LeetCode from './components/LeetCode';
-import Updates from './components/Updates';
 import Timeline from './components/Timeline';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -24,12 +24,12 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <ProofStrip />
         <About />
         <Projects />
         <OpenSource />
         <Skills />
         <LeetCode />
-        <Updates />
         <Timeline />
         <Contact />
       </main>

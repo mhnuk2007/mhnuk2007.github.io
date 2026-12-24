@@ -33,23 +33,11 @@ const FEATURED_PROJECTS = [
     owner: 'mhnuk2007',
     repo: 'oerms',
     title: 'Online Exam & Result Management System',
-    category: 'Flagship Project',
+    category: 'Flagship · Active Hardening',
     featuredDescription:
       'Spring Boot microservices exam platform — OAuth2 authorization server, API gateway with JWT validation, Kafka-graded attempts, database-per-service, Next.js frontend. In active hardening.',
-    technologies: ['Java', 'Spring Boot', 'Next.js', 'Microservices'],
+    technologies: ['OAuth2', 'Kafka', 'API Gateway', 'PostgreSQL', 'Next.js'],
     html_url: 'https://github.com/mhnuk2007/oerms',
-    language: 'Java'
-  },
-
-  {
-    owner: 'mhnuk2007',
-    repo: 'bankingapp',
-    title: 'Banking Application',
-    category: 'Spring Boot Application',
-    featuredDescription:
-      'A Spring Boot banking application in active development, featuring JWT authentication, account management, transactions, and an Angular web interface. Synthetic data only.',
-    technologies: ['Java', 'Spring Boot', 'Angular', 'JWT'],
-    html_url: 'https://github.com/mhnuk2007/bankingapp',
     language: 'Java'
   },
   {
@@ -59,53 +47,61 @@ const FEATURED_PROJECTS = [
     category: 'Distributed Systems',
     featuredDescription:
       'A distributed job scheduling system using PostgreSQL FOR UPDATE SKIP LOCKED for safe concurrent claiming across worker replicas — exactly-once claiming, at-least-once execution with exponential-backoff retries and dead-letter replay.',
-    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Distributed Systems'],
+    technologies: ['Java 25', 'Spring Boot', 'PostgreSQL', 'Testcontainers', '48 tests'],
     html_url: 'https://github.com/mhnuk2007/jobscheduler',
     language: 'Java'
   },
   {
     owner: 'mhnuk2007',
-    repo: 'quizappmicroservices',
+    repo: 'bankingapp',
+    title: 'Banking Application',
+    category: 'Active Development',
+    featuredDescription:
+      'A Spring Boot banking application in active development, featuring JWT authentication, account management, transactions, and an Angular web interface. Synthetic data only.',
+    technologies: ['Java', 'Spring Boot', 'Angular', 'JWT'],
+    html_url: 'https://github.com/mhnuk2007/bankingapp',
+    language: 'Java'
+  },
+  {
+    owner: 'mhnuk2007',
+    repo: 'jakarta-data-tck-ee-runner',
+    title: 'Jakarta Data TCK EE Runner',
+    category: 'Independent Project',
+    featuredDescription:
+      'Independent EPL 2.0 tool running selected Jakarta Data TCK tests against Open Liberty, Eclipse GlassFish and WildFly via Maven and managed Arquillian adapters, with cross-server result comparison. Selected tests only — explicitly not Jakarta EE certification.',
+    technologies: ['Jakarta Data', 'TCK', 'Arquillian', 'Open Liberty', 'GlassFish', 'WildFly'],
+    html_url: 'https://github.com/mhnuk2007/jakarta-data-tck-ee-runner',
+    language: 'Java'
+  },
+];
+
+// Demoted from full cards in Phase 2 (owner review item-by-item):
+// kept as linked practice projects, not deleted.
+const PRACTICE_PROJECTS = [
+  {
     title: 'QuizApp Microservices',
-    category: 'Microservices',
-    featuredDescription:
-      'A microservices-based quiz platform built with Spring Boot, service discovery, authentication, and independently structured services.',
-    technologies: ['Java', 'Spring Boot', 'Eureka', 'JWT'],
+    detail: 'Spring Boot quiz platform with service discovery and JWT authentication',
     html_url: 'https://github.com/mhnuk2007/quizappmicroservices',
-    language: 'Java'
   },
   {
-    owner: 'mhnuk2007',
-    repo: 'task-manager-api',
     title: 'Task Manager API',
-    category: 'Backend Application',
-    featuredDescription:
-      'A Trello-inspired task management backend with JWT authentication, boards, tasks, and role-based user management.',
-    technologies: ['Java', 'Spring Boot', 'Spring Security', 'JWT'],
+    detail: 'Trello-inspired task backend with JWT authentication and role-based users',
     html_url: 'https://github.com/mhnuk2007/task-manager-api',
-    language: 'Java'
   },
   {
-    owner: 'mhnuk2007',
-    repo: 'terraform-aws-practice',
     title: 'Terraform AWS Practice',
-    category: 'Cloud & DevOps',
-    featuredDescription:
-      'Hands-on infrastructure-as-code project for provisioning AWS-style infrastructure using Terraform, Docker, and LocalStack.',
-    technologies: ['Terraform', 'AWS', 'Docker', 'LocalStack'],
+    detail: 'Infrastructure-as-code practice with Terraform, Docker, and LocalStack',
     html_url: 'https://github.com/mhnuk2007/terraform-aws-practice',
-    language: 'HCL'
   },
   {
-    owner: 'mhnuk2007',
-    repo: 'student-app',
     title: 'Student Application',
-    category: 'Docker & Deployment',
-    featuredDescription:
-      'A multi-container application demonstrating containerized application development and service deployment using Docker.',
-    technologies: ['Java', 'Spring Boot', 'Docker', 'Containers'],
+    detail: 'Multi-container application demonstrating Docker deployment',
     html_url: 'https://github.com/mhnuk2007/student-app',
-    language: 'Java'
+  },
+  {
+    title: 'LeetCode Practice Archive',
+    detail: 'Java LeetCode solutions organized by pattern',
+    html_url: 'https://github.com/mhnuk2007/leetcodepractice',
   },
 ];
 
@@ -127,8 +123,8 @@ export default function Projects() {
             </h2>
 
             <p className="text-slate-400 leading-relaxed">
-              A selection of my major projects, long-term engineering work,
-              cloud infrastructure, and civic technology platforms.
+              Six flagship projects: distributed systems, microservices,
+              enterprise Java tooling, and civic technology.
             </p>
           </div>
 
@@ -230,9 +226,28 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="mt-10 text-center">
-          <p className="text-sm text-slate-400">
-            These are selected projects from my work and engineering practice. More repositories are available on GitHub.
+        <div className="mt-12 border-t border-slate-800/60 pt-8">
+          <h3 className="text-sm font-semibold tracking-wider uppercase text-slate-400 mb-4">
+            Practice Projects
+          </h3>
+          <ul className="space-y-2">
+            {PRACTICE_PROJECTS.map((project) => (
+              <li key={project.html_url} className="text-sm text-slate-400">
+                <a
+                  href={project.html_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-slate-300 hover:text-brand-primary transition-colors"
+                >
+                  {project.title}
+                </a>
+                {' — '}
+                {project.detail}
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm text-slate-400 mt-6">
+            More repositories are available on GitHub.
           </p>
         </div>
       </div>
