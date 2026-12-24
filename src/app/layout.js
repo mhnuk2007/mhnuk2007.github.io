@@ -17,17 +17,17 @@ export const metadata = {
   metadataBase: new URL("https://mhnuk2007.tech"),
 
   title: {
-    default: "Mohan Lal | Java Full Stack Developer",
+    default: "Mohan Lal | Java Backend Engineer",
     template: "%s | Mohan Lal",
   },
 
   description:
-      "Mohan Lal is a Java Full Stack Developer specializing in Java, Spring Boot, microservices, Jakarta EE, cloud-native backend systems, and open-source contributions.",
+      "Mohan Lal is a Java Backend Engineer specializing in Spring Boot and Jakarta EE, distributed systems, and Eclipse/Jakarta EE open-source contributions.",
 
   keywords: [
     "Mohan Lal",
     "mhnuk2007",
-    "Java Full-Stack Developer",
+    "Enterprise Java Developer",
     "Java Developer",
     "Spring Boot Developer",
     "Spring Boot Engineer",
@@ -68,7 +68,7 @@ export const metadata = {
     type: "website",
     locale: "en_US",
     url: "https://mhnuk2007.tech/",
-    title: "Mohan Lal | Java Full Stack Developer",
+    title: "Mohan Lal | Java Backend Engineer",
     description:
         "Java, Spring Boot, microservices, Jakarta EE, cloud-native development, and open-source contributions.",
     siteName: "Mohan Lal",
@@ -76,7 +76,7 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Mohan Lal | Java Full Stack Developer",
+    title: "Mohan Lal | Java Backend Engineer",
     description:
         "Java, Spring Boot, microservices, Jakarta EE, cloud-native development, and open-source contributions.",
   },
@@ -103,7 +103,7 @@ const jsonLd = {
       name: "Mohan Lal",
       url: "https://mhnuk2007.tech/",
       image: "https://mhnuk2007.tech/myphoto.png",
-      jobTitle: "Java Full Stack Developer",
+      jobTitle: "Java Backend Engineer",
       sameAs: [
         "https://github.com/mhnuk2007",
         "https://www.linkedin.com/in/mhnuk2007/",
@@ -123,7 +123,7 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": "https://mhnuk2007.tech/#website",
       url: "https://mhnuk2007.tech/",
-      name: "Mohan Lal | Java Full Stack Developer",
+      name: "Mohan Lal | Java Backend Engineer",
       publisher: {
         "@id": "https://mhnuk2007.tech/#person"
       }

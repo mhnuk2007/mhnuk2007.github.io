@@ -40,7 +40,7 @@ export default function Contact() {
           <p className="text-slate-400 leading-relaxed">
             I&apos;m open to connecting with engineering teams, collaborating on
             open-source projects, discussing Java and backend systems architecture, and
-            exploring full-stack software development opportunities.
+            exploring remote Java backend and enterprise Java opportunities.
           </p>
         </div>
 

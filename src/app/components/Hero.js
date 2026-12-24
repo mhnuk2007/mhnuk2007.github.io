@@ -30,7 +30,7 @@ export default function Hero() {
               <span className="block text-xl md:text-2xl text-slate-400 mb-2">
                 Mohan Lal
               </span>
-              Java Full Stack Developer
+              Java Backend Engineer
               <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary text-3xl md:text-4xl lg:text-5xl block mt-2">
                 specializing in Spring Boot & Jakarta EE
@@ -38,8 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              I build scalable backend systems, REST APIs, and microservices
-              with <strong className="text-slate-200">Java, Spring Boot, and modern web technologies</strong>.
+              I build backend systems and REST APIs with <strong className="text-slate-200">Java, Spring Boot, and Jakarta EE</strong>, contribute to Eclipse and Jakarta EE open-source projects, and work on distributed-systems problems such as idempotency and UNKNOWN transaction outcomes.
             </p>
 
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4">
@@ -60,8 +59,8 @@ export default function Hero() {
 
             <div className="mt-12 flex flex-wrap items-center justify-center lg:justify-start gap-x-8 gap-y-3 text-slate-400">
               <span className="text-sm font-medium">Java / Spring Boot</span>
-              <span className="text-sm font-medium">Cloud & DevOps</span>
-              <span className="text-sm font-medium">React / Next.js</span>
+              <span className="text-sm font-medium">Jakarta EE</span>
+              <span className="text-sm font-medium">Distributed Systems</span>
               <span className="text-sm font-medium">Open Source</span>
             </div>
           </div>

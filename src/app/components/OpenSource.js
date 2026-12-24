@@ -12,11 +12,25 @@ export default function OpenSource() {
             url: 'https://github.com/mhnuk2007/finsim',
         },
         {
+            title: 'Eclipse GlassFish',
+            badge: 'Merged PRs #26323, #26218',
+            badgeClass: 'text-brand-primary bg-brand-primary/10 border-brand-primary/20',
+            description:
+                'Built the Jakarta NoSQL TCK runner for GlassFish (19 suites, 112 tests passing via Arquillian and MongoDB Testcontainers, #26323) and a MongoDB Jakarta Data repository smoke test (#26218) credited by name in the official Eclipse GlassFish 8.0.5 release notes.',
+            tags: ['Jakarta EE', 'GlassFish', 'TCK', 'Arquillian', 'Testcontainers', 'MongoDB'],
+            url: 'https://github.com/eclipse-ee4j/glassfish',
+            pullRequests: [
+                { label: '#26323', url: 'https://github.com/eclipse-ee4j/glassfish/pull/26323' },
+                { label: '#26218', url: 'https://github.com/eclipse-ee4j/glassfish/pull/26218' },
+                { label: '8.0.5 release notes', url: 'https://github.com/eclipse-ee4j/glassfish/releases/tag/8.0.5' },
+            ],
+        },
+        {
             title: 'Eclipse JNoSQL',
             badge: 'Merged PRs',
             badgeClass: 'text-brand-primary bg-brand-primary/10 border-brand-primary/20',
             description:
-                'Investigated and resolved ServiceLoader TCCL discovery issues in reactive Quarkus applications (#765, #768), fixed Page.totalElements outside transaction lifecycle (#209, #210), and implemented asynchronous repository methods with CompletionStage (#764).',
+                'Investigated and resolved ServiceLoader TCCL discovery issues in reactive Quarkus applications (#765, #768), fixed Page.totalElements outside transaction lifecycle (#209, #210), and implemented CompletionStage repository return-type support (#764).',
             tags: ['Java', 'Jakarta EE', 'ServiceLoader', 'Quarkus', 'TCCL', 'Testing'],
             url: 'https://github.com/eclipse-jnosql/jnosql',
             pullRequests: [
@@ -29,16 +43,39 @@ export default function OpenSource() {
         },
         {
             title: 'Jakarta Data',
-            badge: 'Merged PRs #1556, #1561',
+            badge: 'Merged PRs #1556, #1561, #1567, #1640',
             badgeClass: 'text-sky-400 bg-sky-500/10 border-sky-500/20',
             description:
-                'Contributed portable TCK test coverage verifying exceptional async CompletionStage completion on entity constraints (#1556), and transaction flush mode semantics for QueryOptions on @JakartaQuery (#1561) verified against Open Liberty.',
+                'Contributed portable TCK test coverage verifying exceptional async CompletionStage completion on entity constraints (#1556) and QueryOptions flush semantics across repository method types — JakartaQuery (#1561), Find/Query/Delete/NativeQuery (#1567) and constraint-based Delete (#1640) — verified against Open Liberty.',
             tags: ['Jakarta Data', 'TCK', 'Open Liberty', 'Async', 'Transactions'],
             url: 'https://github.com/jakartaee/data',
             pullRequests: [
                 { label: '#1556', url: 'https://github.com/jakartaee/data/pull/1556' },
                 { label: '#1561', url: 'https://github.com/jakartaee/data/pull/1561' },
+                { label: '#1567', url: 'https://github.com/jakartaee/data/pull/1567' },
+                { label: '#1640', url: 'https://github.com/jakartaee/data/pull/1640' },
             ],
+        },
+        {
+            title: 'Jakarta Persistence',
+            badge: 'Merged PR #1221',
+            badgeClass: 'text-sky-400 bg-sky-500/10 border-sky-500/20',
+            description:
+                'Expanded TCK coverage for Java records as embeddables (#1221): JPQL navigation, projection and parameter binding through record embeddables, record-immutability update semantics, and JPQL over record composite keys.',
+            tags: ['Jakarta Persistence', 'JPA', 'TCK', 'Java Records', 'JPQL'],
+            url: 'https://github.com/jakartaee/persistence',
+            pullRequests: [
+                { label: '#1221', url: 'https://github.com/jakartaee/persistence/pull/1221' },
+            ],
+        },
+        {
+            title: 'Jakarta Data TCK EE Runner',
+            badge: 'Independent Project',
+            badgeClass: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20',
+            description:
+                'Independent EPL 2.0 tool running selected Jakarta Data TCK tests against Open Liberty, Eclipse GlassFish and WildFly via Maven and managed Arquillian adapters, with cross-server result comparison. Selected tests only — explicitly not Jakarta EE certification.',
+            tags: ['Jakarta Data', 'TCK', 'Arquillian', 'Open Liberty', 'GlassFish', 'WildFly'],
+            url: 'https://github.com/mhnuk2007/jakarta-data-tck-ee-runner',
         },
         {
             title: 'Jakarta Agentic AI & Spring Lens',
@@ -46,7 +83,7 @@ export default function OpenSource() {
             badgeClass: 'text-purple-400 bg-purple-500/10 border-purple-500/20',
             description:
                 'Introduced JSR 354 MonetaryAmount into Jakarta Agentic AI fraud detection models (#59), and implemented immutable BeanDefinitionSummary records with defensive copying and test coverage for Spring Lens (#270).',
-            tags: ['Spring AI', 'Jakarta EE', 'JSR 354', 'Spring Boot', 'Domain Modeling'],
+            tags: ['Jakarta EE', 'JSR 354', 'Spring Boot', 'Domain Modeling'],
             url: 'https://github.com/jakartaee/agentic-ai',
             pullRequests: [
                 { label: '#59', url: 'https://github.com/jakartaee/agentic-ai/pull/59' },
@@ -69,7 +106,7 @@ export default function OpenSource() {
                         </h2>
 
                         <p className="text-slate-400 leading-relaxed">
-                            Building high-assurance distributed systems and contributing to the Java ecosystem through root-cause bug fixes, TCK development, concurrency isolation, and enterprise specifications.
+                            19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (December 2026) — root-cause bug fixes, TCK development, and enterprise specification work — alongside independent projects such as FinSim.
                         </p>
                     </div>
 

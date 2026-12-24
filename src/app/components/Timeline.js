@@ -43,13 +43,13 @@ const milestones = [
         period: '2026',
         title: 'Civic Technology Architecture',
         description:
-            'Architected and deployed the College Teachers Seniority Portal, an authoritative civic technology platform managing 8,978 validated records, 390+ public colleges, and statutory retirement/pension engines with Next.js 16 and TypeScript.',
+            'Built and deployed the College Teachers Seniority Portal, an independent civic-tech application (not an official Government of Sindh website) covering 8,634 officers across 24 seniority lists, with retirement forecasting and pension/pay-fixation calculators, using Next.js 16 and TypeScript.',
     },
     {
         period: 'Now',
         title: 'Continuing to Build',
         description:
-            'Focused on becoming a stronger Java full-stack engineer through open source, system design, backend architecture, cloud-native development, and consistent hands-on practice.',
+            'Focused on Java backend and enterprise Java engineering through Eclipse/Jakarta EE open source, distributed systems, system design, and consistent hands-on practice.',
     },
 ];
 
@@ -69,7 +69,7 @@ export default function Timeline() {
 
                         <p className="text-slate-400 leading-relaxed">
                             A practical, hands-on journey from learning Java fundamentals to
-                            building full-stack applications and contributing to open-source
+                            building backend applications and contributing to open-source
                             software.
                         </p>
                     </div>

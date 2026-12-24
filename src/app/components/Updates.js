@@ -5,7 +5,7 @@ const updates = [
     title: 'College Teachers Seniority Portal',
     date: '2026',
     description:
-        'Engineered an authoritative civic technology platform in Next.js 16, TypeScript, and Tailwind CSS for the College Education Department, managing 8,978 validated records across 24 categories, 390+ colleges, and 6 regional directorates.',
+        'Built an independent civic-tech application in Next.js 16, TypeScript, and Tailwind CSS (not an official Government of Sindh website), covering 8,634 officers across 24 seniority lists, with pension, pay-fixation and promotion calculators.',
     url: 'https://seniorityportal.mhnuk2007.tech/',
     repoLabel: 'Visit Live Seniority Portal',
   },
