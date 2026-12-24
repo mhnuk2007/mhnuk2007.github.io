@@ -3,28 +3,51 @@
 export default function Skills() {
     const skillCategories = [
         {
-            title: 'Backend Engineering',
+            title: 'Core',
             description:
-                'Designing reliable APIs, services, and backend systems with the Java ecosystem.',
+                'Primary stack, used in flagship projects and merged open-source work: Java backend engineering with Spring Boot and Jakarta EE.',
             skills: [
                 'Java',
                 'Spring Boot',
                 'Spring Framework',
+                'Jakarta EE',
+                'Enterprise Java',
+                'Eclipse JNoSQL',
                 'REST APIs',
+                'API Design',
                 'Microservices',
+                'Distributed Systems',
+                'System Design',
                 'JPA / Hibernate',
-                'Maven',
                 'PostgreSQL',
-                'MySQL',
-                'Redis',
-                'Kafka',
+                'Maven',
+                'JUnit',
+                'Docker',
+                'Git',
+                'ServiceLoader',
+                'SPI',
+                'Open Source',
+                'Object-Oriented Design',
+                'Design Patterns',
+                'Data Structures',
+                'Algorithms',
             ],
         },
         {
-            title: 'Frontend Development',
+            title: 'Working',
             description:
-                'Building responsive and maintainable web applications with modern JavaScript technologies.',
+                'Used in projects and practice, including frontend as supporting experience — not presented as core specialisms.',
             skills: [
+                'Kafka',
+                'Redis',
+                'MySQL',
+                'Kubernetes',
+                'Terraform',
+                'AWS',
+                'LocalStack',
+                'GitHub Actions',
+                'CI/CD',
+                'Linux',
                 'React',
                 'Next.js',
                 'TypeScript',
@@ -37,22 +60,7 @@ export default function Skills() {
             ],
         },
         {
-            title: 'Cloud & DevOps',
-            description:
-                'Containerizing applications, automating infrastructure, and working with cloud-native environments.',
-            skills: [
-                'AWS',
-                'Docker',
-                'Kubernetes',
-                'Terraform',
-                'GitHub Actions',
-                'CI/CD',
-                'Linux',
-                'LocalStack',
-            ],
-        },
-        {
-            title: 'AI & Data (Exploring)',
+            title: 'Exploring',
             description:
                 'Currently exploring and learning AI-powered application patterns, including connecting LLMs with structured and vector-based data. This is a learning area, not a core specialism.',
             skills: [
@@ -64,36 +72,6 @@ export default function Skills() {
                 'LangChain',
                 'Embeddings',
                 'AI Integration',
-            ],
-        },
-        {
-            title: 'Engineering & Architecture',
-            description:
-                'Applying software engineering principles to build maintainable and scalable systems.',
-            skills: [
-                'System Design',
-                'Object-Oriented Design',
-                'Design Patterns',
-                'Data Structures',
-                'Algorithms',
-                'Distributed Systems',
-                'API Design',
-                'Git',
-            ],
-        },
-        {
-            title: 'Java Ecosystem & Open Source',
-            description:
-                'Learning and contributing to modern enterprise Java and open-source projects.',
-            skills: [
-                'Jakarta EE',
-                'Eclipse JNoSQL',
-                'Enterprise Java',
-                'Open Source',
-                'ServiceLoader',
-                'SPI',
-                'Maven',
-                'JUnit',
             ],
         },
     ];
@@ -111,8 +89,9 @@ export default function Skills() {
                     </h2>
 
                     <p className="text-slate-400 max-w-2xl mx-auto">
-                        My primary focus is the Java ecosystem, complemented by modern
-                        frontend development as supporting experience, cloud-native infrastructure, and DevOps. AI topics are an area I am exploring.
+                        Skills tiered by evidence: Core is my primary Java backend stack,
+                        Working covers technologies used in projects and practice (frontend
+                        as supporting experience), and Exploring is a learning area.
                     </p>
                 </div>
 
