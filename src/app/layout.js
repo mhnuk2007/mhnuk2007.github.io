@@ -110,8 +110,6 @@ const jsonLd = {
         "Spring Boot",
         "Jakarta EE",
         "Microservices",
-    "Distributed Systems",
-    "Eclipse GlassFish",
         "PostgreSQL",
         "Next.js",
         "Docker",
