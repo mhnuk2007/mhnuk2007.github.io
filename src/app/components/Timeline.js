@@ -2,6 +2,9 @@
 
 import ScrollReveal from './ScrollReveal';
 
+// Merged Journey (Phase 2): former Recent Updates + Timeline condensed into
+// one timeline. Learning history is reframed and preserved, not deleted;
+// links previously carried by Updates entries are kept on the matching entry.
 const milestones = [
     {
         period: '2025',
@@ -11,39 +14,49 @@ const milestones = [
     },
     {
         period: '2025',
-        title: 'Building Full-Stack Applications',
+        title: 'Building Applications End to End',
         description:
-            'Expanded into full-stack development by combining Spring Boot services with modern frontend technologies including React, Next.js, TypeScript, and Tailwind CSS.',
+            'Expanded into building complete applications by combining Spring Boot services with supporting frontend technologies including React, Next.js, TypeScript, and Tailwind CSS.',
     },
     {
         period: '2026',
         title: 'Data Structures & Algorithms',
         description:
             'Developed a structured problem-solving routine using LeetCode, with continued practice across dynamic programming, trees, graphs, sliding window, binary search, and other patterns.',
+        url: 'https://github.com/mhnuk2007/leetcodepractice',
+        urlLabel: 'Java DSA Repository',
     },
     {
         period: '2026',
         title: 'Cloud, Containers & Infrastructure',
         description:
             'Deepened practical knowledge of Docker, Kubernetes, Terraform, AWS concepts, PostgreSQL, and local cloud environments while building and deploying backend-focused projects.',
+        url: 'https://github.com/mhnuk2007/jobscheduler',
+        urlLabel: 'Cloud-Native Project',
     },
     {
         period: '2026',
         title: 'Jakarta EE & Enterprise Java',
         description:
-            'Started a structured journey into Jakarta EE and enterprise Java technologies, exploring APIs, specifications, architecture, and the wider Java ecosystem.',
+            'Deepening my understanding of Jakarta EE, enterprise Java applications, specifications, APIs, dependency injection, persistence, and modern enterprise application architecture.',
+        url: 'https://github.com/mhnuk2007/learning-jakarta-ee-11',
+        urlLabel: 'Jakarta EE Learning',
     },
     {
         period: '2026',
         title: 'Open Source Contributions',
         description:
-            'Began contributing to Eclipse JNoSQL by investigating issues, creating reproducible tests, implementing fixes, and participating in technical discussions through pull requests.',
+            'Contributing to Eclipse and Jakarta EE projects — investigating issues, creating reproducible tests, implementing fixes, and participating in technical discussions through pull requests.',
+        url: 'https://github.com/mhnuk2007/jnosql',
+        urlLabel: 'Eclipse JNoSQL',
     },
     {
         period: '2026',
         title: 'Civic Technology Architecture',
         description:
             'Built and deployed the College Teachers Seniority Portal, an independent civic-tech application (not an official Government of Sindh website) covering 8,634 officers across 24 seniority lists, with retirement forecasting and pension/pay-fixation calculators, using Next.js 16 and TypeScript.',
+        url: 'https://seniorityportal.mhnuk2007.tech/',
+        urlLabel: 'Visit Live Seniority Portal',
     },
     {
         period: 'Now',
@@ -64,13 +77,13 @@ export default function Timeline() {
                         </p>
 
                         <h2 className="text-3xl font-bold text-slate-100 mb-4">
-                            My Journey So Far
+                            Journey
                         </h2>
 
                         <p className="text-slate-400 leading-relaxed">
-                            A practical, hands-on journey from learning Java fundamentals to
-                            building backend applications and contributing to open-source
-                            software.
+                            From learning Java fundamentals to building backend
+                            applications and contributing to open-source software —
+                            what I am learning, building, and contributing to.
                         </p>
                     </div>
                 </ScrollReveal>
@@ -113,6 +126,18 @@ export default function Timeline() {
                                             <p className="text-sm text-slate-400 leading-relaxed">
                                                 {item.description}
                                             </p>
+
+                                            {item.url && (
+                                                <a
+                                                    href={item.url}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="inline-flex items-center gap-2 text-sm font-medium text-brand-primary hover:text-indigo-400 transition-colors mt-3"
+                                                >
+                                                    {item.urlLabel}
+                                                    <span>-&gt;</span>
+                                                </a>
+                                            )}
                                         </div>
                                     </div>
 

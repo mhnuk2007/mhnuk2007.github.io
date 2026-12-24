@@ -16,7 +16,6 @@ const mobileNavLinks = [
   { href: '#opensource', label: 'Open Source' },
   { href: '#skills', label: 'Skills' },
   { href: '#leetcode', label: 'LeetCode' },
-  { href: '#updates', label: 'Updates' },
   { href: '#timeline', label: 'Journey' },
   { href: '#about', label: 'About' },
   { href: '#contact', label: 'Contact' },
