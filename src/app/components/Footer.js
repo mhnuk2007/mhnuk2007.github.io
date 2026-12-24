@@ -30,7 +30,7 @@ export default function Footer() {
           <div>
             <p className="font-semibold text-slate-200">Mohan Lal</p>
             <p className="text-xs text-slate-400 mt-1">
-              Java Full-Stack Developer
+              Java Backend Engineer
             </p>
           </div>
         </a>

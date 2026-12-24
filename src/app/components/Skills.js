@@ -52,9 +52,9 @@ export default function Skills() {
             ],
         },
         {
-            title: 'AI & Data',
+            title: 'AI & Data (Exploring)',
             description:
-                'Exploring AI-powered applications and connecting LLMs with structured and vector-based data.',
+                'Currently exploring and learning AI-powered application patterns, including connecting LLMs with structured and vector-based data. This is a learning area, not a core specialism.',
             skills: [
                 'Spring AI',
                 'RAG',
@@ -112,8 +112,7 @@ export default function Skills() {
 
                     <p className="text-slate-400 max-w-2xl mx-auto">
                         My primary focus is the Java ecosystem, complemented by modern
-                        frontend development, cloud-native infrastructure, DevOps, and
-                        AI-powered application development.
+                        frontend development as supporting experience, cloud-native infrastructure, and DevOps. AI topics are an area I am exploring.
                     </p>
                 </div>
 

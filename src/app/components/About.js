@@ -20,10 +20,9 @@ export default function About() {
               <p>
                 I am a self-taught{' '}
                 <strong className="text-slate-200">
-                  Java Full-Stack Developer
+                  Java Backend Engineer
                 </strong>{' '}
-                with a strong focus on backend engineering, application
-                architecture, and cloud-native development.
+                focused on Spring Boot and Jakarta EE backend engineering, distributed systems, and open-source contribution. Frontend work with React, Next.js and TypeScript is supporting experience, not my primary identity.
               </p>
 
               <p>
@@ -45,13 +44,15 @@ export default function About() {
               </p>
 
               <p>
-                I also actively explore{' '}
+                I contribute to{' '}
                 <strong className="text-brand-primary">
-                  open-source software and AI engineering
-                </strong>
-                , including contributions to the Eclipse JNoSQL ecosystem,
-                Jakarta EE technologies, retrieval-augmented generation, and
-                vector databases.
+                  Eclipse and Jakarta EE open-source projects
+                </strong>{' '}
+                — 19 merged upstream pull requests in Eclipse, Jakarta EE and
+                Spring-ecosystem projects (December 2026), including work
+                credited in the Eclipse GlassFish 8.0.5 release notes. I am
+                also exploring AI engineering topics such as
+                retrieval-augmented generation and vector databases.
               </p>
             </div>
 
@@ -97,8 +98,7 @@ export default function About() {
                 </h3>
 
                 <p className="text-slate-400 text-sm leading-relaxed">
-                  Contributing to the Java ecosystem through open-source work,
-                  including Eclipse JNoSQL and related Jakarta EE technologies.
+                  19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (December 2026), including Eclipse GlassFish, Jakarta Data, Jakarta Persistence and Eclipse JNoSQL.
                 </p>
               </div>
             </div>
@@ -117,7 +117,8 @@ export default function About() {
                   'System Design',
                   'Cloud Native',
                   'Open Source',
-                  'AI Engineering',
+                  'Jakarta EE',
+                  'Distributed Systems',
                 ].map((tag) => (
                   <span
                     key={tag}

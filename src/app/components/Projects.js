@@ -9,8 +9,9 @@ const FEATURED_PROJECTS = [
     title: 'FinSim — Financial Network Simulator',
     category: 'Flagship Distributed Systems Project',
     featuredDescription:
-      'An open-source distributed financial network simulator connecting independent participant services (banks, merchants, gateways), orchestrating payment state machines with UNKNOWN, enforcing strict idempotency, and injecting deterministic distributed systems failures.',
-    technologies: ['Java 21', 'Spring Boot 3', 'Spring Modulith', 'PostgreSQL 17', 'Flyway', 'Testcontainers', 'Docker'],
+      'A pre-alpha, Apache 2.0 open-source financial-network simulator for testing distributed payment failures with synthetic data — not a real-money or production payment system. Models UNKNOWN transaction outcomes, idempotency, duplicate delivery and deterministic scenario replay across independent participant services.',
+    technologies: ['Java 21', 'Spring Boot 4.2', 'Spring Modulith', 'PostgreSQL 17', 'Flyway', 'Testcontainers', 'Docker'],
+    statusLabel: 'Live Demo (pre-alpha)',
     html_url: 'https://finsim.mhnuk2007.tech/',
     isLive: true,
     language: 'Java'
@@ -21,10 +22,11 @@ const FEATURED_PROJECTS = [
     title: 'College Teachers Seniority & Retirement Portal',
     category: 'Flagship Civic Tech Project',
     featuredDescription:
-      'An authoritative civic technology analytical compendium for the College Education Department, Government of Sindh. Manages 8,978 validated records across 24 categories, 390+ public degree colleges, 6 regional directorates, interactive retirement calendars, and statutory pension/pay calculators.',
+      'An independent civic-tech application (not an official Government of Sindh website) compiling available departmental records for Sindh college teachers. Searchable seniority lists covering 8,634 officers across 24 seniority lists, a college directory, retirement forecasting, and pension, pay-fixation and promotion calculators.',
     technologies: ['Next.js 16', 'TypeScript', 'React 19', 'Tailwind CSS', 'Vitest'],
     html_url: 'https://seniorityportal.mhnuk2007.tech/',
     isPrivate: true,
+    statusLabel: 'Live Application',
     language: 'TypeScript'
   },
   {
@@ -43,9 +45,9 @@ const FEATURED_PROJECTS = [
     owner: 'mhnuk2007',
     repo: 'bankingapp',
     title: 'Banking Application',
-    category: 'Full-Stack Application',
+    category: 'Spring Boot Application',
     featuredDescription:
-      'A modern full-stack banking application featuring JWT authentication, secure account management, transactions, and a modern web interface.',
+      'A Spring Boot banking application in active development, featuring JWT authentication, account management, transactions, and an Angular web interface. Synthetic data only.',
     technologies: ['Java', 'Spring Boot', 'Angular', 'JWT'],
     html_url: 'https://github.com/mhnuk2007/bankingapp',
     language: 'Java'
@@ -56,7 +58,7 @@ const FEATURED_PROJECTS = [
     title: 'Distributed Job Scheduler',
     category: 'Distributed Systems',
     featuredDescription:
-      'A distributed job scheduling system designed to support reliable and exactly-once job execution across worker replicas.',
+      'A distributed job scheduling system using PostgreSQL FOR UPDATE SKIP LOCKED for safe concurrent claiming across worker replicas, with retry, backoff and replay for reliable, idempotent job execution.',
     technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Distributed Systems'],
     html_url: 'https://github.com/mhnuk2007/jobscheduler',
     language: 'Java'
@@ -173,7 +175,7 @@ export default function Projects() {
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                       <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                     </span>
-                    Live Production
+                    {project.statusLabel || 'Live Application'}
                   </span>
                 ) : (
                   <span className="text-xs text-brand-primary bg-brand-primary/10 px-2.5 py-1 rounded-full border border-brand-primary/20">
