@@ -22,7 +22,7 @@ export default function About() {
                 <strong className="text-slate-200">
                   Java Backend Engineer
                 </strong>{' '}
-                focused on Spring Boot and Jakarta EE backend engineering, distributed systems, and open-source contribution. Frontend work with React, Next.js and TypeScript is supporting experience, not my primary identity.
+                who builds Spring Boot services and tests how different Jakarta EE runtimes handle the same code.
               </p>
 
               <p>

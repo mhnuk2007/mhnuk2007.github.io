@@ -23,7 +23,7 @@ export default function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-primary opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-primary" />
               </span>
-              Open to Opportunities
+              Open to remote Java backend roles
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-slate-100">
@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              I build backend systems and REST APIs with <strong className="text-slate-200">Java, Spring Boot, and Jakarta EE</strong>, contribute to Eclipse and Jakarta EE open-source projects, and work on distributed-systems problems such as idempotency and UNKNOWN transaction outcomes.
+              I created <strong className="text-slate-200">FinSim</strong> to test how payment systems recover when a bank moves money but its reply gets lost. I also write compatibility tests for Jakarta EE and contribute to Eclipse GlassFish and JNoSQL.
             </p>
 
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4">

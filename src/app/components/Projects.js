@@ -9,10 +9,10 @@ const FEATURED_PROJECTS = [
     title: 'FinSim — Financial Network Simulator',
     category: 'Flagship Distributed Systems Project',
     featuredDescription:
-      'A pre-alpha, Apache 2.0 open-source financial-network simulator for testing distributed payment failures with synthetic data — not a real-money or production payment system. Models UNKNOWN transaction outcomes, idempotency, duplicate delivery and deterministic scenario replay across independent participant services.',
+      'Simulate a bank crediting an account and losing the reply. Resolve the UNKNOWN transfer and verify that the balance changes only once. This pre-alpha simulator uses synthetic data only.',
     technologies: ['Java 21', 'Spring Boot 4.2', 'Spring Modulith', 'PostgreSQL 17', 'Flyway', 'Testcontainers', 'Docker'],
     statusLabel: 'Live Demo (pre-alpha)',
-    html_url: 'https://finsim.mhnuk2007.tech/',
+    html_url: 'https://finsim.mhnuk2007.tech/cockpit/?tab=workbench&mode=demo&network=sandbox',
     isLive: true,
     language: 'Java'
   },
@@ -22,7 +22,7 @@ const FEATURED_PROJECTS = [
     title: 'College Teachers Seniority & Retirement Portal',
     category: 'Flagship Civic Tech Project',
     featuredDescription:
-      'An independent civic-tech application (not an official Government of Sindh website) compiling available departmental records for Sindh college teachers. Searchable seniority lists covering 8,634 officers across 24 seniority lists, a college directory, retirement forecasting, and pension, pay-fixation and promotion calculators.',
+      'An independent civic-tech application (not an official Government of Sindh website) compiling available departmental records for Sindh college teachers. Searchable seniority lists, a college directory, retirement forecasting, and pension, pay-fixation and promotion calculators.',
     technologies: ['Next.js 16', 'TypeScript', 'React 19', 'Tailwind CSS', 'Vitest'],
     html_url: 'https://seniorityportal.mhnuk2007.tech/',
     isPrivate: true,

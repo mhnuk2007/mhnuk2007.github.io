@@ -1,22 +1,22 @@
 const PROOF_ITEMS = [
   {
-    value: '19 merged upstream PRs',
+    value: '21 merged upstream PRs',
     detail:
-      'Eclipse, Jakarta EE and Spring-ecosystem projects (December 2026)',
+      '19 in Eclipse, Jakarta EE and the Spring ecosystem as of Dec 27, 2026',
   },
   {
     value: 'Eclipse GlassFish 8.0.5',
     detail: 'Credited by name in the official release notes',
   },
   {
-    value: '8,634 officers / 24 seniority lists',
+    value: '14 external contributors',
     detail:
-      'Independent College Teachers Seniority Portal — not an official Government of Sindh website',
+      '99 merged FinSim PRs through Dec 27, 2026, excluding bots',
   },
   {
-    value: 'FinSim live demo (pre-alpha)',
+    value: 'Jakarta Data TCK Runner',
     detail:
-      'Financial-network simulator with synthetic data only — not a production payment system',
+      'Run individual compatibility tests and compare results across Java runtimes',
   },
 ];
 

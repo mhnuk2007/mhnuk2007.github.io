@@ -3,13 +3,14 @@ import React from 'react';
 export default function OpenSource() {
     const contributions = [
         {
-            title: 'FinSim (Simulator)',
-            badge: 'Creator & Lead',
+            title: 'FinSim',
+            badge: 'Creator & Lead Maintainer',
             badgeClass: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20',
             description:
-                'Creator and architect of an open-source distributed financial network simulator. Connects independent services over a versioned HTTP contract, enforces idempotency, models first-class UNKNOWN state machines with ADR 0001 reconciliation, and injects reproducible distributed faults.',
+                'I review payment recovery logic, mentor contributors and maintain the shared HTTP contract for Java, Python, TypeScript and Go banks. I introduced a volunteer maintainer program to share code review and mentoring.',
             tags: ['Java 21', 'Spring Modulith', 'PostgreSQL 17', 'Distributed Systems', 'Flyway', 'ArchUnit'],
             url: 'https://github.com/mhnuk2007/finsim',
+            program: 'https://github.com/mhnuk2007/finsim/blob/main/docs/maintainer-program.md',
         },
         {
             title: 'Eclipse GlassFish',
@@ -106,7 +107,7 @@ export default function OpenSource() {
                         </h2>
 
                         <p className="text-slate-400 leading-relaxed">
-                            Root-cause bug fixes, TCK development, and enterprise specification work in Eclipse, Jakarta EE and Spring-ecosystem projects — alongside independent projects such as FinSim.
+                            I contribute compatibility tests and bug fixes to Eclipse, Jakarta EE and Spring projects. I also maintain FinSim and the Jakarta Data TCK Runner.
                         </p>
                     </div>
 
@@ -152,6 +153,11 @@ export default function OpenSource() {
                             </div>
 
                             <div className="mt-auto pt-4 border-t border-slate-800">
+                                {item.program && (
+                                    <a className="text-sm text-brand-primary underline underline-offset-4" href={item.program}>
+                                        Volunteer Maintainer Program
+                                    </a>
+                                )}
                                 {item.pullRequests && (
                                     <div className="flex flex-wrap gap-3 mb-4">
                                         {item.pullRequests.map((pullRequest) => (

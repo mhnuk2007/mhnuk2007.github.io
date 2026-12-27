@@ -54,15 +54,15 @@ const milestones = [
         period: '2026',
         title: 'Civic Technology Architecture',
         description:
-            'Built and deployed the College Teachers Seniority Portal, an independent civic-tech application (not an official Government of Sindh website) covering 8,634 officers across 24 seniority lists, with retirement forecasting and pension/pay-fixation calculators, using Next.js 16 and TypeScript.',
+            'Built and deployed the College Teachers Seniority Portal, an independent civic-tech application (not an official Government of Sindh website), with retirement forecasting and pension/pay-fixation calculators, using Next.js 16 and TypeScript.',
         url: 'https://seniorityportal.mhnuk2007.tech/',
         urlLabel: 'Visit Live Seniority Portal',
     },
     {
         period: 'Now',
-        title: 'Continuing to Build',
+        title: 'Maintaining FinSim and the Jakarta Data TCK Runner',
         description:
-            'Focused on Java backend and enterprise Java engineering through Eclipse/Jakarta EE open source, distributed systems, system design, and consistent hands-on practice.',
+            'I review pull requests, help contributors reproduce payment failures and compare Jakarta Data test results across application servers.',
     },
 ];
 

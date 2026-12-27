@@ -22,7 +22,7 @@ export const metadata = {
   },
 
   description:
-      "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
+      "Mohan Lal, Java Backend Engineer and FinSim creator. Explore Spring Boot payment recovery, Jakarta EE compatibility tests and Eclipse GlassFish contributions.",
 
   keywords: [
     "Mohan Lal",
@@ -67,7 +67,7 @@ export const metadata = {
     url: "https://mhnuk2007.tech/",
     title: "Mohan Lal | Java Backend Engineer",
     description:
-        "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
+        "Mohan Lal, Java Backend Engineer and FinSim creator. Explore Spring Boot payment recovery, Jakarta EE compatibility tests and Eclipse GlassFish contributions.",
     siteName: "Mohan Lal",
   },
 
@@ -75,7 +75,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mohan Lal | Java Backend Engineer",
     description:
-        "Java Backend Engineer (Spring Boot, Jakarta EE) — 19 merged Eclipse/Jakarta EE PRs (Dec 2026), credited in GlassFish 8.0.5 release notes. Open to remote roles.",
+        "Mohan Lal, Java Backend Engineer and FinSim creator. Explore Spring Boot payment recovery, Jakarta EE compatibility tests and Eclipse GlassFish contributions.",
   },
 
   robots: {
